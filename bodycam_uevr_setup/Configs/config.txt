@@ -1,0 +1,8 @@
+Frontend_RequestedRuntime=openxr_loader.dll
+VR_PassDepthToRuntime=true
+VR_DecoupledPitch=true
+VR_UncapFramerate=true
+VR_WorldScale=1.000000
+VR_AimMethod=1
+VR_ControllersAllowed=true
+VR_RenderingMethod=1
